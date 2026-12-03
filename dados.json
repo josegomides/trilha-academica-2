@@ -1,0 +1,1591 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Mateus Martins Viana",
+      "email": "mateus.viana@email.com",
+      "curso": "Sistemas de Informação"
+    },
+    {
+      "id": 2,
+      "nome": "José Antônio Salgado Gomides",
+      "email": "jose.gomides@email.com",
+      "curso": "Sistemas de Informação"
+    },
+    {
+      "id": 3,
+      "nome": "Yuri Eduardo Mendes Araujo",
+      "email": "yuri.araujo@email.com",
+      "curso": "Sistemas de Informação"
+    },
+    {
+      "id": 4,
+      "nome": "Larissa Ferreira Campos",
+      "email": "larissa.campos@email.com",
+      "curso": "Agronomia"
+    },
+    {
+      "id": 5,
+      "nome": "Gabriel Rocha Teixeira",
+      "email": "gabriel.teixeira@email.com",
+      "curso": "Licenciatura em Química"
+    },
+    {
+      "id": 6,
+      "nome": "Beatriz Alves Moreira",
+      "email": "beatriz.moreira@email.com",
+      "curso": "Zootecnia"
+    },
+    {
+      "id": 7,
+      "nome": "Lucas Pereira Nunes",
+      "email": "lucas.nunes@email.com",
+      "curso": "Sistemas de Informação"
+    },
+    {
+      "id": 8,
+      "nome": "Rafael Souza Lima",
+      "email": "rafael.lima@email.com",
+      "curso": "Agronomia"
+    },
+    {
+      "id": 9,
+      "nome": "Ana Clara Ribeiro",
+      "email": "anaclara.ribeiro@email.com",
+      "curso": "Licenciatura em Química"
+    },
+    {
+      "id": 10,
+      "nome": "Pedro Henrique Martins",
+      "email": "pedro.martins@email.com",
+      "curso": "Zootecnia"
+    }
+  ],
+  "trabalhos": [
+    {
+      "id": 1,
+      "nome": "Projeto Final — Trilha Acadêmica",
+      "disciplina": "Programação Web I",
+      "professor": "Prof. Dr. Paulo César Ferreira Melo",
+      "descricao": "Site completo com HTML, CSS e JavaScript para organizar e acompanhar trabalhos em grupo.",
+      "prazoInterno": "2026-12-07",
+      "prazoFinal": "2026-12-11",
+      "liderId": 1,
+      "membros": [
+        1,
+        2,
+        3
+      ],
+      "finalizado": false
+    },
+    {
+      "id": 2,
+      "nome": "Pesquisa sobre o uso do celular pelos alunos",
+      "disciplina": "Probabilidade e Estatística",
+      "professor": "Profa. Helena Castro",
+      "descricao": "Questionário com a turma de Sistemas de Informação e análise estatística do tempo de uso do celular, com medidas de posição, dispersão e gráficos.",
+      "prazoInterno": "2026-12-08",
+      "prazoFinal": "2026-12-14",
+      "liderId": 2,
+      "membros": [
+        2,
+        1,
+        3
+      ],
+      "finalizado": false
+    },
+    {
+      "id": 3,
+      "nome": "Plano de negócios de uma startup",
+      "disciplina": "Fundamentos de Administração",
+      "professor": "Prof. Marcelo Andrade",
+      "descricao": "Plano de negócios de uma startup de tecnologia para o agro, com mercado, público, SWOT e custos.",
+      "prazoInterno": "2026-11-24",
+      "prazoFinal": "2026-11-28",
+      "liderId": 2,
+      "membros": [
+        2,
+        1,
+        3,
+        7
+      ],
+      "finalizado": true
+    },
+    {
+      "id": 4,
+      "nome": "Modelagem do sistema de biblioteca",
+      "disciplina": "Análise de Sistema Orientado a Objetos",
+      "professor": "Profa. Camila Duarte",
+      "descricao": "Casos de uso e diagrama de classes de um sistema de empréstimo de livros.",
+      "prazoInterno": "2026-12-14",
+      "prazoFinal": "2026-12-18",
+      "liderId": 3,
+      "membros": [
+        3,
+        2,
+        7
+      ],
+      "finalizado": false
+    },
+    {
+      "id": 5,
+      "nome": "Análise de fertilidade do solo da área experimental",
+      "disciplina": "Fertilidade do Solo e Nutrição de Plantas",
+      "professor": "Prof. Roberto Siqueira",
+      "descricao": "Coleta de amostras, interpretação da análise química do solo e recomendação de adubação para a área experimental.",
+      "prazoInterno": "2026-12-11",
+      "prazoFinal": "2026-12-15",
+      "liderId": 4,
+      "membros": [
+        4,
+        8
+      ],
+      "finalizado": false
+    },
+    {
+      "id": 6,
+      "nome": "Plano de aula com experimento de reações químicas",
+      "disciplina": "Metodologia do Ensino de Química",
+      "professor": "Profa. Juliana Prado",
+      "descricao": "Plano de aula para o ensino médio com um experimento simples e seguro sobre reações químicas.",
+      "prazoInterno": "2026-12-09",
+      "prazoFinal": "2026-12-12",
+      "liderId": 5,
+      "membros": [
+        5,
+        9
+      ],
+      "finalizado": false
+    },
+    {
+      "id": 7,
+      "nome": "Formulação de ração para bovinos de leite",
+      "disciplina": "Nutrição Animal",
+      "professor": "Prof. Eduardo Fonseca",
+      "descricao": "Levantamento das exigências nutricionais e formulação de uma ração balanceada para vacas em lactação.",
+      "prazoInterno": "2026-12-10",
+      "prazoFinal": "2026-12-14",
+      "liderId": 6,
+      "membros": [
+        6,
+        10
+      ],
+      "finalizado": false
+    }
+  ],
+  "tarefas": [
+    {
+      "id": 1,
+      "trabalhoId": 1,
+      "titulo": "Criar o protótipo das 9 telas",
+      "descricao": "Desenhar as 9 telas do sistema com o mesmo cabeçalho, cores e componentes.",
+      "responsavelId": 2,
+      "prazo": "2026-11-20",
+      "status": "concluida",
+      "dataConclusao": "2026-11-18",
+      "entregas": [
+        {
+          "link": "https://drive.google.com/exemplo/prototipo-trilha",
+          "comentario": "Versão final.",
+          "usuarioId": 2,
+          "data": "2026-11-18",
+          "hora": "22:05"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "trabalhoId": 1,
+      "titulo": "Estruturar as páginas em HTML semântico",
+      "descricao": "Montar as 9 páginas com header, nav, main, section, article e footer.",
+      "responsavelId": 1,
+      "prazo": "2026-11-25",
+      "status": "concluida",
+      "dataConclusao": "2026-11-24",
+      "entregas": [
+        {
+          "link": "https://github.com/exemplo/trilha-academica/html",
+          "comentario": "Versão final.",
+          "usuarioId": 1,
+          "data": "2026-11-24",
+          "hora": "23:00"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "trabalhoId": 1,
+      "titulo": "Estilizar com CSS e Flexbox",
+      "descricao": "Aplicar as cores, os componentes e o layout responsivo com Flexbox.",
+      "responsavelId": 3,
+      "prazo": "2026-12-06",
+      "status": "em-andamento",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 4,
+      "trabalhoId": 1,
+      "titulo": "Programar o JavaScript e o localStorage",
+      "descricao": "Semáforo, histórico, avaliação entre pares, relatório e dados salvos no navegador.",
+      "responsavelId": 1,
+      "prazo": "2026-12-09",
+      "status": "em-andamento",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 5,
+      "trabalhoId": 1,
+      "titulo": "Revisar o console e testar no laboratório",
+      "descricao": "Abrir todas as telas no computador do laboratório e corrigir qualquer erro do console.",
+      "responsavelId": 1,
+      "prazo": "2026-12-03",
+      "status": "a-fazer",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 6,
+      "trabalhoId": 2,
+      "titulo": "Aplicar o questionário na turma",
+      "descricao": "Aplicar o questionário sobre o tempo de uso do celular com os alunos de Sistemas de Informação.",
+      "responsavelId": 2,
+      "prazo": "2026-11-26",
+      "status": "concluida",
+      "dataConclusao": "2026-11-25",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/forms/exemplo/uso-do-celular",
+          "comentario": "Versão final.",
+          "usuarioId": 2,
+          "data": "2026-11-25",
+          "hora": "18:10"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "trabalhoId": 2,
+      "titulo": "Calcular média, mediana e desvio padrão",
+      "descricao": "Medidas de posição e dispersão do tempo de uso por dia.",
+      "responsavelId": 1,
+      "prazo": "2026-12-05",
+      "status": "em-andamento",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 8,
+      "trabalhoId": 2,
+      "titulo": "Montar os gráficos",
+      "descricao": "Histograma e gráfico de barras do tempo de uso por faixa de horas.",
+      "responsavelId": 3,
+      "prazo": "2026-12-08",
+      "status": "a-fazer",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 9,
+      "trabalhoId": 2,
+      "titulo": "Escrever as conclusões",
+      "descricao": "Interpretar os resultados e escrever a conclusão do relatório.",
+      "responsavelId": 2,
+      "prazo": "2026-12-10",
+      "status": "a-fazer",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 10,
+      "trabalhoId": 3,
+      "titulo": "Pesquisar o mercado",
+      "descricao": "Levantar concorrentes e tamanho do mercado de tecnologia para o agro.",
+      "responsavelId": 1,
+      "prazo": "2026-11-19",
+      "status": "concluida",
+      "dataConclusao": "2026-11-18",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/document/exemplo/pesquisa-mercado",
+          "comentario": "Versão final.",
+          "usuarioId": 1,
+          "data": "2026-11-18",
+          "hora": "21:25"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "trabalhoId": 3,
+      "titulo": "Definir o público-alvo",
+      "descricao": "Descrever o perfil dos clientes e suas necessidades.",
+      "responsavelId": 3,
+      "prazo": "2026-11-21",
+      "status": "concluida",
+      "dataConclusao": "2026-11-20",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/document/exemplo/publico-alvo",
+          "comentario": "Versão final.",
+          "usuarioId": 3,
+          "data": "2026-11-20",
+          "hora": "17:15"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "trabalhoId": 3,
+      "titulo": "Montar a análise SWOT",
+      "descricao": "Forças, fraquezas, oportunidades e ameaças da startup.",
+      "responsavelId": 1,
+      "prazo": "2026-11-22",
+      "status": "concluida",
+      "dataConclusao": "2026-11-23",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/document/exemplo/analise-swot",
+          "comentario": "Versão final.",
+          "usuarioId": 1,
+          "data": "2026-11-23",
+          "hora": "14:55"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "trabalhoId": 3,
+      "titulo": "Calcular os custos iniciais",
+      "descricao": "Investimento inicial e custos fixos dos primeiros 12 meses.",
+      "responsavelId": 2,
+      "prazo": "2026-11-23",
+      "status": "concluida",
+      "dataConclusao": "2026-11-23",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/spreadsheets/exemplo/custos-iniciais",
+          "comentario": "Versão final.",
+          "usuarioId": 2,
+          "data": "2026-11-23",
+          "hora": "13:40"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "trabalhoId": 3,
+      "titulo": "Preparar a apresentação",
+      "descricao": "Slides com o resumo do plano de negócios.",
+      "responsavelId": 2,
+      "prazo": "2026-11-26",
+      "status": "concluida",
+      "dataConclusao": "2026-11-26",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/presentation/exemplo/plano-de-negocios",
+          "comentario": "Versão final.",
+          "usuarioId": 2,
+          "data": "2026-11-26",
+          "hora": "20:45"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "trabalhoId": 4,
+      "titulo": "Levantar os requisitos",
+      "descricao": "Listar os requisitos funcionais do sistema de biblioteca.",
+      "responsavelId": 3,
+      "prazo": "2026-11-28",
+      "status": "concluida",
+      "dataConclusao": "2026-11-27",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/document/exemplo/requisitos-biblioteca",
+          "comentario": "Versão final.",
+          "usuarioId": 3,
+          "data": "2026-11-27",
+          "hora": "22:25"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "trabalhoId": 4,
+      "titulo": "Desenhar o diagrama de casos de uso",
+      "descricao": "Atores e casos de uso de empréstimo, devolução e reserva.",
+      "responsavelId": 2,
+      "prazo": "2026-12-08",
+      "status": "em-andamento",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 17,
+      "trabalhoId": 4,
+      "titulo": "Montar o diagrama de classes",
+      "descricao": "Classes, atributos, métodos e relacionamentos.",
+      "responsavelId": 7,
+      "prazo": "2026-12-12",
+      "status": "a-fazer",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 18,
+      "trabalhoId": 5,
+      "titulo": "Coletar as amostras de solo",
+      "descricao": "Coletar 20 amostras simples da área experimental e formar a amostra composta.",
+      "responsavelId": 8,
+      "prazo": "2026-11-24",
+      "status": "concluida",
+      "dataConclusao": "2026-11-23",
+      "entregas": [
+        {
+          "link": "https://drive.google.com/exemplo/amostras-solo",
+          "comentario": "Versão final.",
+          "usuarioId": 8,
+          "data": "2026-11-23",
+          "hora": "16:35"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "trabalhoId": 5,
+      "titulo": "Interpretar a análise química",
+      "descricao": "Interpretar pH, matéria orgânica, fósforo e potássio do laudo do laboratório.",
+      "responsavelId": 4,
+      "prazo": "2026-12-07",
+      "status": "em-andamento",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 20,
+      "trabalhoId": 5,
+      "titulo": "Recomendar a adubação",
+      "descricao": "Calcular calagem e adubação de acordo com o manual de recomendação.",
+      "responsavelId": 4,
+      "prazo": "2026-12-12",
+      "status": "a-fazer",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 21,
+      "trabalhoId": 6,
+      "titulo": "Escolher o experimento",
+      "descricao": "Escolher um experimento seguro e com materiais de baixo custo.",
+      "responsavelId": 9,
+      "prazo": "2026-11-25",
+      "status": "concluida",
+      "dataConclusao": "2026-11-24",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/document/exemplo/experimento-reacoes",
+          "comentario": "Versão final.",
+          "usuarioId": 9,
+          "data": "2026-11-24",
+          "hora": "20:05"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "trabalhoId": 6,
+      "titulo": "Escrever o plano de aula",
+      "descricao": "Objetivos, conteúdo, metodologia e avaliação para uma aula de 50 minutos.",
+      "responsavelId": 5,
+      "prazo": "2026-12-06",
+      "status": "em-andamento",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 23,
+      "trabalhoId": 6,
+      "titulo": "Testar o experimento no laboratório",
+      "descricao": "Fazer o experimento antes da aula e registrar os resultados com fotos.",
+      "responsavelId": 9,
+      "prazo": "2026-12-10",
+      "status": "a-fazer",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 24,
+      "trabalhoId": 7,
+      "titulo": "Levantar as exigências nutricionais",
+      "descricao": "Exigências de energia, proteína e minerais para vacas em lactação.",
+      "responsavelId": 10,
+      "prazo": "2026-11-27",
+      "status": "concluida",
+      "dataConclusao": "2026-11-26",
+      "entregas": [
+        {
+          "link": "https://docs.google.com/spreadsheets/exemplo/exigencias-bovinos",
+          "comentario": "Versão final.",
+          "usuarioId": 10,
+          "data": "2026-11-26",
+          "hora": "17:25"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "trabalhoId": 7,
+      "titulo": "Calcular a formulação da ração",
+      "descricao": "Balancear milho, farelo de soja e núcleo mineral para atender as exigências.",
+      "responsavelId": 6,
+      "prazo": "2026-12-08",
+      "status": "em-andamento",
+      "dataConclusao": null,
+      "entregas": []
+    },
+    {
+      "id": 26,
+      "trabalhoId": 7,
+      "titulo": "Apresentar o relatório",
+      "descricao": "Relatório com a formulação final e o custo por quilo da ração.",
+      "responsavelId": 6,
+      "prazo": "2026-12-13",
+      "status": "a-fazer",
+      "dataConclusao": null,
+      "entregas": []
+    }
+  ],
+  "historico": [
+    {
+      "id": 91,
+      "trabalhoId": 4,
+      "tarefaId": 16,
+      "usuarioId": 2,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Desenhar o diagrama de casos de uso\".",
+      "data": "2026-11-30",
+      "hora": "18:20"
+    },
+    {
+      "id": 90,
+      "trabalhoId": 5,
+      "tarefaId": 19,
+      "usuarioId": 4,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Interpretar a análise química\".",
+      "data": "2026-11-29",
+      "hora": "10:20"
+    },
+    {
+      "id": 89,
+      "trabalhoId": 7,
+      "tarefaId": 25,
+      "usuarioId": 6,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Calcular a formulação da ração\".",
+      "data": "2026-11-28",
+      "hora": "14:00"
+    },
+    {
+      "id": 88,
+      "trabalhoId": 4,
+      "tarefaId": 15,
+      "usuarioId": 3,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Levantar os requisitos\".",
+      "data": "2026-11-27",
+      "hora": "22:30"
+    },
+    {
+      "id": 87,
+      "trabalhoId": 4,
+      "tarefaId": 15,
+      "usuarioId": 3,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Levantar os requisitos\".",
+      "data": "2026-11-27",
+      "hora": "22:25"
+    },
+    {
+      "id": 86,
+      "trabalhoId": 2,
+      "tarefaId": 7,
+      "usuarioId": 1,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Calcular média, mediana e desvio padrão\".",
+      "data": "2026-11-27",
+      "hora": "19:40"
+    },
+    {
+      "id": 85,
+      "trabalhoId": 1,
+      "tarefaId": 3,
+      "usuarioId": 3,
+      "tipo": "editou",
+      "descricao": "editou a tarefa \"Estilizar com CSS e Flexbox\".",
+      "data": "2026-11-27",
+      "hora": "10:30"
+    },
+    {
+      "id": 84,
+      "trabalhoId": 3,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "finalizou",
+      "descricao": "finalizou o trabalho.",
+      "data": "2026-11-26",
+      "hora": "21:40"
+    },
+    {
+      "id": 83,
+      "trabalhoId": 3,
+      "tarefaId": 14,
+      "usuarioId": 2,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Preparar a apresentação\".",
+      "data": "2026-11-26",
+      "hora": "20:50"
+    },
+    {
+      "id": 82,
+      "trabalhoId": 3,
+      "tarefaId": 14,
+      "usuarioId": 2,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Preparar a apresentação\".",
+      "data": "2026-11-26",
+      "hora": "20:45"
+    },
+    {
+      "id": 81,
+      "trabalhoId": 1,
+      "tarefaId": 4,
+      "usuarioId": 1,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Programar o JavaScript e o localStorage\".",
+      "data": "2026-11-26",
+      "hora": "20:00"
+    },
+    {
+      "id": 80,
+      "trabalhoId": 6,
+      "tarefaId": 22,
+      "usuarioId": 5,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Escrever o plano de aula\".",
+      "data": "2026-11-26",
+      "hora": "19:00"
+    },
+    {
+      "id": 79,
+      "trabalhoId": 7,
+      "tarefaId": 24,
+      "usuarioId": 10,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Levantar as exigências nutricionais\".",
+      "data": "2026-11-26",
+      "hora": "17:30"
+    },
+    {
+      "id": 78,
+      "trabalhoId": 7,
+      "tarefaId": 24,
+      "usuarioId": 10,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Levantar as exigências nutricionais\".",
+      "data": "2026-11-26",
+      "hora": "17:25"
+    },
+    {
+      "id": 77,
+      "trabalhoId": 2,
+      "tarefaId": 6,
+      "usuarioId": 2,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Aplicar o questionário na turma\".",
+      "data": "2026-11-25",
+      "hora": "18:15"
+    },
+    {
+      "id": 76,
+      "trabalhoId": 2,
+      "tarefaId": 6,
+      "usuarioId": 2,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Aplicar o questionário na turma\".",
+      "data": "2026-11-25",
+      "hora": "18:10"
+    },
+    {
+      "id": 75,
+      "trabalhoId": 1,
+      "tarefaId": 3,
+      "usuarioId": 3,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Estilizar com CSS e Flexbox\".",
+      "data": "2026-11-25",
+      "hora": "14:20"
+    },
+    {
+      "id": 74,
+      "trabalhoId": 1,
+      "tarefaId": 2,
+      "usuarioId": 1,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Estruturar as páginas em HTML semântico\".",
+      "data": "2026-11-24",
+      "hora": "23:05"
+    },
+    {
+      "id": 73,
+      "trabalhoId": 1,
+      "tarefaId": 2,
+      "usuarioId": 1,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Estruturar as páginas em HTML semântico\".",
+      "data": "2026-11-24",
+      "hora": "23:00"
+    },
+    {
+      "id": 72,
+      "trabalhoId": 6,
+      "tarefaId": 21,
+      "usuarioId": 9,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Escolher o experimento\".",
+      "data": "2026-11-24",
+      "hora": "20:10"
+    },
+    {
+      "id": 71,
+      "trabalhoId": 6,
+      "tarefaId": 21,
+      "usuarioId": 9,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Escolher o experimento\".",
+      "data": "2026-11-24",
+      "hora": "20:05"
+    },
+    {
+      "id": 70,
+      "trabalhoId": 3,
+      "tarefaId": 14,
+      "usuarioId": 2,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Preparar a apresentação\".",
+      "data": "2026-11-24",
+      "hora": "15:30"
+    },
+    {
+      "id": 69,
+      "trabalhoId": 5,
+      "tarefaId": 18,
+      "usuarioId": 8,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Coletar as amostras de solo\".",
+      "data": "2026-11-23",
+      "hora": "16:40"
+    },
+    {
+      "id": 68,
+      "trabalhoId": 5,
+      "tarefaId": 18,
+      "usuarioId": 8,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Coletar as amostras de solo\".",
+      "data": "2026-11-23",
+      "hora": "16:35"
+    },
+    {
+      "id": 67,
+      "trabalhoId": 4,
+      "tarefaId": 15,
+      "usuarioId": 3,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Levantar os requisitos\".",
+      "data": "2026-11-23",
+      "hora": "15:00"
+    },
+    {
+      "id": 66,
+      "trabalhoId": 3,
+      "tarefaId": 12,
+      "usuarioId": 1,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Montar a análise SWOT\" com atraso.",
+      "data": "2026-11-23",
+      "hora": "15:00"
+    },
+    {
+      "id": 65,
+      "trabalhoId": 3,
+      "tarefaId": 12,
+      "usuarioId": 1,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Montar a análise SWOT\".",
+      "data": "2026-11-23",
+      "hora": "14:55"
+    },
+    {
+      "id": 64,
+      "trabalhoId": 3,
+      "tarefaId": 13,
+      "usuarioId": 2,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Calcular os custos iniciais\".",
+      "data": "2026-11-23",
+      "hora": "13:45"
+    },
+    {
+      "id": 63,
+      "trabalhoId": 3,
+      "tarefaId": 13,
+      "usuarioId": 2,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Calcular os custos iniciais\".",
+      "data": "2026-11-23",
+      "hora": "13:40"
+    },
+    {
+      "id": 62,
+      "trabalhoId": 4,
+      "tarefaId": 17,
+      "usuarioId": 3,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Montar o diagrama de classes\" para Lucas Pereira Nunes.",
+      "data": "2026-11-23",
+      "hora": "10:15"
+    },
+    {
+      "id": 61,
+      "trabalhoId": 4,
+      "tarefaId": 16,
+      "usuarioId": 3,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Desenhar o diagrama de casos de uso\" para José Antônio Salgado Gomides.",
+      "data": "2026-11-23",
+      "hora": "10:12"
+    },
+    {
+      "id": 60,
+      "trabalhoId": 4,
+      "tarefaId": 15,
+      "usuarioId": 3,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Levantar os requisitos\" para Yuri Eduardo Mendes Araujo.",
+      "data": "2026-11-23",
+      "hora": "10:10"
+    },
+    {
+      "id": 59,
+      "trabalhoId": 4,
+      "tarefaId": null,
+      "usuarioId": 3,
+      "tipo": "membro",
+      "descricao": "adicionou Lucas Pereira Nunes ao trabalho.",
+      "data": "2026-11-23",
+      "hora": "10:02"
+    },
+    {
+      "id": 58,
+      "trabalhoId": 4,
+      "tarefaId": null,
+      "usuarioId": 3,
+      "tipo": "membro",
+      "descricao": "adicionou José Antônio Salgado Gomides ao trabalho.",
+      "data": "2026-11-23",
+      "hora": "10:01"
+    },
+    {
+      "id": 57,
+      "trabalhoId": 4,
+      "tarefaId": null,
+      "usuarioId": 3,
+      "tipo": "criou",
+      "descricao": "criou o trabalho \"Modelagem do sistema de biblioteca\".",
+      "data": "2026-11-23",
+      "hora": "10:00"
+    },
+    {
+      "id": 56,
+      "trabalhoId": 1,
+      "tarefaId": 5,
+      "usuarioId": 1,
+      "tipo": "transferiu",
+      "descricao": "transferiu a tarefa \"Revisar o console e testar no laboratório\" para Mateus Martins Viana.",
+      "data": "2026-11-21",
+      "hora": "16:05"
+    },
+    {
+      "id": 55,
+      "trabalhoId": 7,
+      "tarefaId": 24,
+      "usuarioId": 10,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Levantar as exigências nutricionais\".",
+      "data": "2026-11-21",
+      "hora": "08:15"
+    },
+    {
+      "id": 54,
+      "trabalhoId": 3,
+      "tarefaId": 13,
+      "usuarioId": 2,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Calcular os custos iniciais\".",
+      "data": "2026-11-20",
+      "hora": "19:00"
+    },
+    {
+      "id": 53,
+      "trabalhoId": 3,
+      "tarefaId": 11,
+      "usuarioId": 3,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Definir o público-alvo\".",
+      "data": "2026-11-20",
+      "hora": "17:20"
+    },
+    {
+      "id": 52,
+      "trabalhoId": 3,
+      "tarefaId": 11,
+      "usuarioId": 3,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Definir o público-alvo\".",
+      "data": "2026-11-20",
+      "hora": "17:15"
+    },
+    {
+      "id": 51,
+      "trabalhoId": 1,
+      "tarefaId": 5,
+      "usuarioId": 1,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Revisar o console e testar no laboratório\" para José Antônio Salgado Gomides.",
+      "data": "2026-11-20",
+      "hora": "11:00"
+    },
+    {
+      "id": 50,
+      "trabalhoId": 5,
+      "tarefaId": 18,
+      "usuarioId": 8,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Coletar as amostras de solo\".",
+      "data": "2026-11-20",
+      "hora": "07:00"
+    },
+    {
+      "id": 49,
+      "trabalhoId": 6,
+      "tarefaId": 21,
+      "usuarioId": 9,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Escolher o experimento\".",
+      "data": "2026-11-19",
+      "hora": "15:00"
+    },
+    {
+      "id": 48,
+      "trabalhoId": 7,
+      "tarefaId": 26,
+      "usuarioId": 6,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Apresentar o relatório\" para Beatriz Alves Moreira.",
+      "data": "2026-11-19",
+      "hora": "09:50"
+    },
+    {
+      "id": 47,
+      "trabalhoId": 7,
+      "tarefaId": 25,
+      "usuarioId": 6,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Calcular a formulação da ração\" para Beatriz Alves Moreira.",
+      "data": "2026-11-19",
+      "hora": "09:45"
+    },
+    {
+      "id": 46,
+      "trabalhoId": 7,
+      "tarefaId": 24,
+      "usuarioId": 6,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Levantar as exigências nutricionais\" para Pedro Henrique Martins.",
+      "data": "2026-11-19",
+      "hora": "09:40"
+    },
+    {
+      "id": 45,
+      "trabalhoId": 7,
+      "tarefaId": null,
+      "usuarioId": 6,
+      "tipo": "membro",
+      "descricao": "adicionou Pedro Henrique Martins ao trabalho.",
+      "data": "2026-11-19",
+      "hora": "09:31"
+    },
+    {
+      "id": 44,
+      "trabalhoId": 7,
+      "tarefaId": null,
+      "usuarioId": 6,
+      "tipo": "criou",
+      "descricao": "criou o trabalho \"Formulação de ração para bovinos de leite\".",
+      "data": "2026-11-19",
+      "hora": "09:30"
+    },
+    {
+      "id": 43,
+      "trabalhoId": 3,
+      "tarefaId": 12,
+      "usuarioId": 1,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Montar a análise SWOT\".",
+      "data": "2026-11-19",
+      "hora": "09:10"
+    },
+    {
+      "id": 42,
+      "trabalhoId": 1,
+      "tarefaId": 2,
+      "usuarioId": 1,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Estruturar as páginas em HTML semântico\".",
+      "data": "2026-11-19",
+      "hora": "08:30"
+    },
+    {
+      "id": 41,
+      "trabalhoId": 1,
+      "tarefaId": 1,
+      "usuarioId": 2,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Criar o protótipo das 9 telas\".",
+      "data": "2026-11-18",
+      "hora": "22:10"
+    },
+    {
+      "id": 40,
+      "trabalhoId": 1,
+      "tarefaId": 1,
+      "usuarioId": 2,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Criar o protótipo das 9 telas\".",
+      "data": "2026-11-18",
+      "hora": "22:05"
+    },
+    {
+      "id": 39,
+      "trabalhoId": 3,
+      "tarefaId": 10,
+      "usuarioId": 1,
+      "tipo": "concluiu",
+      "descricao": "concluiu a tarefa \"Pesquisar o mercado\".",
+      "data": "2026-11-18",
+      "hora": "21:30"
+    },
+    {
+      "id": 38,
+      "trabalhoId": 3,
+      "tarefaId": 10,
+      "usuarioId": 1,
+      "tipo": "entregou",
+      "descricao": "registrou uma entrega na tarefa \"Pesquisar o mercado\".",
+      "data": "2026-11-18",
+      "hora": "21:25"
+    },
+    {
+      "id": 37,
+      "trabalhoId": 6,
+      "tarefaId": 23,
+      "usuarioId": 5,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Testar o experimento no laboratório\" para Ana Clara Ribeiro.",
+      "data": "2026-11-18",
+      "hora": "13:30"
+    },
+    {
+      "id": 36,
+      "trabalhoId": 6,
+      "tarefaId": 22,
+      "usuarioId": 5,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Escrever o plano de aula\" para Gabriel Rocha Teixeira.",
+      "data": "2026-11-18",
+      "hora": "13:25"
+    },
+    {
+      "id": 35,
+      "trabalhoId": 6,
+      "tarefaId": 21,
+      "usuarioId": 5,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Escolher o experimento\" para Ana Clara Ribeiro.",
+      "data": "2026-11-18",
+      "hora": "13:20"
+    },
+    {
+      "id": 34,
+      "trabalhoId": 6,
+      "tarefaId": null,
+      "usuarioId": 5,
+      "tipo": "membro",
+      "descricao": "adicionou Ana Clara Ribeiro ao trabalho.",
+      "data": "2026-11-18",
+      "hora": "13:16"
+    },
+    {
+      "id": 33,
+      "trabalhoId": 6,
+      "tarefaId": null,
+      "usuarioId": 5,
+      "tipo": "criou",
+      "descricao": "criou o trabalho \"Plano de aula com experimento de reações químicas\".",
+      "data": "2026-11-18",
+      "hora": "13:15"
+    },
+    {
+      "id": 32,
+      "trabalhoId": 2,
+      "tarefaId": 6,
+      "usuarioId": 2,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Aplicar o questionário na turma\".",
+      "data": "2026-11-17",
+      "hora": "19:30"
+    },
+    {
+      "id": 31,
+      "trabalhoId": 5,
+      "tarefaId": 20,
+      "usuarioId": 4,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Recomendar a adubação\" para Larissa Ferreira Campos.",
+      "data": "2026-11-17",
+      "hora": "09:00"
+    },
+    {
+      "id": 30,
+      "trabalhoId": 5,
+      "tarefaId": 19,
+      "usuarioId": 4,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Interpretar a análise química\" para Larissa Ferreira Campos.",
+      "data": "2026-11-17",
+      "hora": "08:55"
+    },
+    {
+      "id": 29,
+      "trabalhoId": 5,
+      "tarefaId": 18,
+      "usuarioId": 4,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Coletar as amostras de solo\" para Rafael Souza Lima.",
+      "data": "2026-11-17",
+      "hora": "08:50"
+    },
+    {
+      "id": 28,
+      "trabalhoId": 5,
+      "tarefaId": null,
+      "usuarioId": 4,
+      "tipo": "membro",
+      "descricao": "adicionou Rafael Souza Lima ao trabalho.",
+      "data": "2026-11-17",
+      "hora": "08:41"
+    },
+    {
+      "id": 27,
+      "trabalhoId": 5,
+      "tarefaId": null,
+      "usuarioId": 4,
+      "tipo": "criou",
+      "descricao": "criou o trabalho \"Análise de fertilidade do solo da área experimental\".",
+      "data": "2026-11-17",
+      "hora": "08:40"
+    },
+    {
+      "id": 26,
+      "trabalhoId": 2,
+      "tarefaId": 9,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Escrever as conclusões\" para José Antônio Salgado Gomides.",
+      "data": "2026-11-16",
+      "hora": "14:30"
+    },
+    {
+      "id": 25,
+      "trabalhoId": 2,
+      "tarefaId": 8,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Montar os gráficos\" para Yuri Eduardo Mendes Araujo.",
+      "data": "2026-11-16",
+      "hora": "14:28"
+    },
+    {
+      "id": 24,
+      "trabalhoId": 2,
+      "tarefaId": 7,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Calcular média, mediana e desvio padrão\" para Mateus Martins Viana.",
+      "data": "2026-11-16",
+      "hora": "14:25"
+    },
+    {
+      "id": 23,
+      "trabalhoId": 2,
+      "tarefaId": 6,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Aplicar o questionário na turma\" para José Antônio Salgado Gomides.",
+      "data": "2026-11-16",
+      "hora": "14:20"
+    },
+    {
+      "id": 22,
+      "trabalhoId": 2,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "membro",
+      "descricao": "adicionou Yuri Eduardo Mendes Araujo ao trabalho.",
+      "data": "2026-11-16",
+      "hora": "14:12"
+    },
+    {
+      "id": 21,
+      "trabalhoId": 2,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "membro",
+      "descricao": "adicionou Mateus Martins Viana ao trabalho.",
+      "data": "2026-11-16",
+      "hora": "14:11"
+    },
+    {
+      "id": 20,
+      "trabalhoId": 2,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou o trabalho \"Pesquisa sobre o uso do celular pelos alunos\".",
+      "data": "2026-11-16",
+      "hora": "14:10"
+    },
+    {
+      "id": 19,
+      "trabalhoId": 3,
+      "tarefaId": 11,
+      "usuarioId": 3,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Definir o público-alvo\".",
+      "data": "2026-11-15",
+      "hora": "16:45"
+    },
+    {
+      "id": 18,
+      "trabalhoId": 3,
+      "tarefaId": 10,
+      "usuarioId": 1,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Pesquisar o mercado\".",
+      "data": "2026-11-13",
+      "hora": "10:00"
+    },
+    {
+      "id": 17,
+      "trabalhoId": 3,
+      "tarefaId": 14,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Preparar a apresentação\" para José Antônio Salgado Gomides.",
+      "data": "2026-11-12",
+      "hora": "20:25"
+    },
+    {
+      "id": 16,
+      "trabalhoId": 3,
+      "tarefaId": 13,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Calcular os custos iniciais\" para José Antônio Salgado Gomides.",
+      "data": "2026-11-12",
+      "hora": "20:22"
+    },
+    {
+      "id": 15,
+      "trabalhoId": 3,
+      "tarefaId": 12,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Montar a análise SWOT\" para Mateus Martins Viana.",
+      "data": "2026-11-12",
+      "hora": "20:20"
+    },
+    {
+      "id": 14,
+      "trabalhoId": 3,
+      "tarefaId": 11,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Definir o público-alvo\" para Yuri Eduardo Mendes Araujo.",
+      "data": "2026-11-12",
+      "hora": "20:18"
+    },
+    {
+      "id": 13,
+      "trabalhoId": 3,
+      "tarefaId": 10,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Pesquisar o mercado\" para Mateus Martins Viana.",
+      "data": "2026-11-12",
+      "hora": "20:15"
+    },
+    {
+      "id": 12,
+      "trabalhoId": 3,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "membro",
+      "descricao": "adicionou Lucas Pereira Nunes ao trabalho.",
+      "data": "2026-11-12",
+      "hora": "20:08"
+    },
+    {
+      "id": 11,
+      "trabalhoId": 3,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "membro",
+      "descricao": "adicionou Yuri Eduardo Mendes Araujo ao trabalho.",
+      "data": "2026-11-12",
+      "hora": "20:07"
+    },
+    {
+      "id": 10,
+      "trabalhoId": 3,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "membro",
+      "descricao": "adicionou Mateus Martins Viana ao trabalho.",
+      "data": "2026-11-12",
+      "hora": "20:06"
+    },
+    {
+      "id": 9,
+      "trabalhoId": 3,
+      "tarefaId": null,
+      "usuarioId": 2,
+      "tipo": "criou",
+      "descricao": "criou o trabalho \"Plano de negócios de uma startup\".",
+      "data": "2026-11-12",
+      "hora": "20:05"
+    },
+    {
+      "id": 8,
+      "trabalhoId": 1,
+      "tarefaId": 1,
+      "usuarioId": 2,
+      "tipo": "iniciou",
+      "descricao": "iniciou a tarefa \"Criar o protótipo das 9 telas\".",
+      "data": "2026-11-11",
+      "hora": "09:15"
+    },
+    {
+      "id": 7,
+      "trabalhoId": 1,
+      "tarefaId": 4,
+      "usuarioId": 1,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Programar o JavaScript e o localStorage\" para Mateus Martins Viana.",
+      "data": "2026-11-10",
+      "hora": "19:50"
+    },
+    {
+      "id": 6,
+      "trabalhoId": 1,
+      "tarefaId": 3,
+      "usuarioId": 1,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Estilizar com CSS e Flexbox\" para Yuri Eduardo Mendes Araujo.",
+      "data": "2026-11-10",
+      "hora": "19:48"
+    },
+    {
+      "id": 5,
+      "trabalhoId": 1,
+      "tarefaId": 2,
+      "usuarioId": 1,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Estruturar as páginas em HTML semântico\" para Mateus Martins Viana.",
+      "data": "2026-11-10",
+      "hora": "19:45"
+    },
+    {
+      "id": 4,
+      "trabalhoId": 1,
+      "tarefaId": 1,
+      "usuarioId": 1,
+      "tipo": "criou",
+      "descricao": "criou a tarefa \"Criar o protótipo das 9 telas\" para José Antônio Salgado Gomides.",
+      "data": "2026-11-10",
+      "hora": "19:42"
+    },
+    {
+      "id": 3,
+      "trabalhoId": 1,
+      "tarefaId": null,
+      "usuarioId": 1,
+      "tipo": "membro",
+      "descricao": "adicionou Yuri Eduardo Mendes Araujo ao trabalho.",
+      "data": "2026-11-10",
+      "hora": "19:32"
+    },
+    {
+      "id": 2,
+      "trabalhoId": 1,
+      "tarefaId": null,
+      "usuarioId": 1,
+      "tipo": "membro",
+      "descricao": "adicionou José Antônio Salgado Gomides ao trabalho.",
+      "data": "2026-11-10",
+      "hora": "19:31"
+    },
+    {
+      "id": 1,
+      "trabalhoId": 1,
+      "tarefaId": null,
+      "usuarioId": 1,
+      "tipo": "criou",
+      "descricao": "criou o trabalho \"Projeto Final — Trilha Acadêmica\".",
+      "data": "2026-11-10",
+      "hora": "19:30"
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": 1,
+      "trabalhoId": 3,
+      "avaliadorId": 2,
+      "avaliadoId": 1,
+      "notas": {
+        "participacao": 5,
+        "qualidade": 5,
+        "pontualidade": 5,
+        "comunicacao": 5
+      },
+      "pontoForte": "Organizou a pesquisa de mercado e ajudou todo mundo."
+    },
+    {
+      "id": 2,
+      "trabalhoId": 3,
+      "avaliadorId": 2,
+      "avaliadoId": 3,
+      "notas": {
+        "participacao": 5,
+        "qualidade": 4,
+        "pontualidade": 5,
+        "comunicacao": 5
+      },
+      "pontoForte": "Definiu o público-alvo com muita clareza."
+    },
+    {
+      "id": 3,
+      "trabalhoId": 3,
+      "avaliadorId": 2,
+      "avaliadoId": 7,
+      "notas": {
+        "participacao": 2,
+        "qualidade": 3,
+        "pontualidade": 2,
+        "comunicacao": 2
+      },
+      "pontoForte": ""
+    },
+    {
+      "id": 4,
+      "trabalhoId": 3,
+      "avaliadorId": 3,
+      "avaliadoId": 1,
+      "notas": {
+        "participacao": 5,
+        "qualidade": 5,
+        "pontualidade": 4,
+        "comunicacao": 5
+      },
+      "pontoForte": "A análise SWOT ficou muito bem feita."
+    },
+    {
+      "id": 5,
+      "trabalhoId": 3,
+      "avaliadorId": 3,
+      "avaliadoId": 2,
+      "notas": {
+        "participacao": 5,
+        "qualidade": 5,
+        "pontualidade": 3,
+        "comunicacao": 5
+      },
+      "pontoForte": "Liderou o grupo e montou ótimos slides."
+    },
+    {
+      "id": 6,
+      "trabalhoId": 3,
+      "avaliadorId": 3,
+      "avaliadoId": 7,
+      "notas": {
+        "participacao": 2,
+        "qualidade": 2,
+        "pontualidade": 3,
+        "comunicacao": 2
+      },
+      "pontoForte": ""
+    },
+    {
+      "id": 7,
+      "trabalhoId": 3,
+      "avaliadorId": 7,
+      "avaliadoId": 1,
+      "notas": {
+        "participacao": 5,
+        "qualidade": 4,
+        "pontualidade": 5,
+        "comunicacao": 5
+      },
+      "pontoForte": "Sempre entrega no prazo."
+    },
+    {
+      "id": 8,
+      "trabalhoId": 3,
+      "avaliadorId": 7,
+      "avaliadoId": 2,
+      "notas": {
+        "participacao": 4,
+        "qualidade": 5,
+        "pontualidade": 4,
+        "comunicacao": 5
+      },
+      "pontoForte": "Explica bem e organiza as reuniões."
+    },
+    {
+      "id": 9,
+      "trabalhoId": 3,
+      "avaliadorId": 7,
+      "avaliadoId": 3,
+      "notas": {
+        "participacao": 5,
+        "qualidade": 4,
+        "pontualidade": 5,
+        "comunicacao": 4
+      },
+      "pontoForte": "Comunicação excelente com o grupo."
+    }
+  ]
+}
