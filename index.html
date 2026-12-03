@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escolher usuário — Trilha Acadêmica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="conteudo" class="entrada">
+    <section class="apresentacao">
+      <img src="img/icone-escola-branco.svg" alt="" width="64" height="64">
+      <h1>Trilha Acadêmica</h1>
+      <p>Organize, distribua e acompanhe seus trabalhos em grupo.</p>
+      <img src="img/ilustracao-tarefas.svg" alt="Lista de tarefas com itens concluídos" width="170" height="130">
+    </section>
+
+    <section>
+      <h2>Escolha um usuário para continuar</h2>
+      <ul id="lista-usuarios"></ul>
+
+      <div class="restaurar">
+        <button type="button" id="btn-restaurar" class="botao botao-pequeno">Restaurar dados de exemplo</button>
+        <p class="pequeno">Desfaz as alterações feitas neste navegador.</p>
+        <p id="msg-restaurar" class="mensagem oculto"></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Novo usuário</h2>
+      <form id="form-novo-usuario" action="meus-trabalhos.html" novalidate>
+        <div class="campo">
+          <label for="nome">Nome <span class="obrigatorio">*</span></label>
+          <input type="text" id="nome" placeholder="Ex.: João Silva" required>
+          <p id="erro-nome" class="mensagem-erro"></p>
+        </div>
+        <div class="campo">
+          <label for="email">E-mail <span class="obrigatorio">*</span></label>
+          <input type="email" id="email" placeholder="Ex.: joao@email.com" required>
+          <p id="erro-email" class="mensagem-erro"></p>
+        </div>
+        <div class="campo">
+          <label for="curso">Curso <span class="obrigatorio">*</span></label>
+          <select id="curso" required>
+            <option value="">Selecione o curso</option>
+            <option>Sistemas de Informação</option>
+            <option>Agronomia</option>
+            <option>Licenciatura em Química</option>
+            <option>Zootecnia</option>
+          </select>
+          <p id="erro-curso" class="mensagem-erro"></p>
+        </div>
+        <button type="submit" class="botao botao-primario"><img src="img/icone-pessoa-mais-branco.svg" alt="" width="20" height="20"> Cadastrar usuário</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="rodape">
+    <p>Trilha Acadêmica — organização de trabalhos em grupo</p>
+  </footer>
+
+  <script src="js/comum.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
