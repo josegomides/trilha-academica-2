@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhe da tarefa — Trilha Acadêmica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="cabecalho">
+    <a href="meus-trabalhos.html" class="logo linha"><img src="img/icone-escola-branco.svg" alt="" width="28" height="28"> Trilha Acadêmica</a>
+    <nav id="menu-principal" aria-label="Menu principal">
+      <ul>
+        <li><a href="meus-trabalhos.html" class="linha"><img src="img/icone-casa-branco.svg" alt="" width="18" height="18"> Meus trabalhos</a></li>
+      </ul>
+    </nav>
+    <p class="usuario-atual linha">
+      Usando como:
+      <a href="index.html" class="trocar-usuario linha" title="Trocar de usuário">
+        <span id="nome-usuario-atual">...</span> <img src="img/icone-seta-baixo-tinta.svg" alt="" width="18" height="18">
+      </a>
+    </p>
+  </header>
+
+  <main id="conteudo" class="painel">
+    <div class="topo-pagina entre">
+      <div class="linha">
+        <a href="painel-trabalho.html" class="voltar"><img src="img/icone-seta-voltar-tinta.svg" alt="Voltar" width="24" height="24"></a>
+        <div>
+          <h1>Detalhe da tarefa</h1>
+        </div>
+      </div>
+    </div>
+
+    <article class="tarefa-resumo entre">
+      <div>
+        <div class="linha">
+          <span id="semaforo-tarefa" class="semaforo semaforo-grande"></span>
+          <h2 id="titulo-tarefa">Tarefa</h2>
+        </div>
+        <p><strong>Responsável:</strong> <span id="responsavel-tarefa"></span></p>
+        <p><strong>Descrição:</strong> <span id="descricao-tarefa"></span></p>
+        <p><strong>Status:</strong> <span id="status-tarefa" class="etiqueta status"></span></p>
+      </div>
+
+      <div class="tarefa-lateral">
+        <span id="prazo-tarefa" class="etiqueta"></span>
+        <div class="linha">
+          <a href="criar-tarefa.html" id="btn-editar-tarefa" class="botao"><img src="img/icone-lapis-tinta.svg" alt="" width="18" height="18"> Editar</a>
+          <button type="button" id="btn-iniciar" class="botao"><img src="img/icone-play-tinta.svg" alt="" width="18" height="18"> Iniciar</button>
+          <button type="button" id="btn-concluir" class="botao botao-sucesso"><img src="img/icone-check-branco.svg" alt="" width="18" height="18"> Concluir</button>
+        </div>
+        <p id="msg-tarefa" class="mensagem oculto"></p>
+      </div>
+    </article>
+
+    <div class="colunas">
+      <section class="coluna-larga">
+        <h2 class="titulo-secao">Registrar entrega</h2>
+        <form id="form-entrega" novalidate>
+        <div class="campo">
+          <label for="link-entrega">Link da entrega <span class="obrigatorio">*</span></label>
+          <input type="url" id="link-entrega" placeholder="https://docs.google.com/..." required>
+          <p id="erro-link-entrega" class="mensagem-erro"></p>
+        </div>
+        <div class="campo">
+          <label for="comentario-entrega">Comentário sobre a entrega</label>
+          <textarea id="comentario-entrega" rows="3" maxlength="300"></textarea>
+          <p id="erro-comentario-entrega" class="mensagem-erro"></p>
+        </div>
+          <p id="msg-entrega" class="mensagem oculto"></p>
+          <div class="acoes-formulario">
+            <button type="submit" id="btn-registrar-entrega" class="botao botao-primario"><img src="img/icone-enviar-branco.svg" alt="" width="20" height="20"> Registrar entrega</button>
+          </div>
+        </form>
+
+        <h3 class="titulo-secao">Entregas registradas</h3>
+        <ul id="lista-entregas" class="lista-entregas"></ul>
+      </section>
+
+      <section class="coluna">
+        <h2 class="titulo-secao">Histórico da tarefa</h2>
+        <ol id="historico-tarefa" class="linha-do-tempo"></ol>
+        <a href="historico.html">Ver histórico completo do trabalho</a>
+      </section>
+    </div>
+  </main>
+
+  <footer id="rodape">
+    <p>Trilha Acadêmica — organização de trabalhos em grupo</p>
+  </footer>
+
+  <script src="js/comum.js"></script>
+  <script src="js/detalhe-tarefa.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do trabalho — Trilha Acadêmica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="cabecalho">
+    <a href="meus-trabalhos.html" class="logo linha"><img src="img/icone-escola-branco.svg" alt="" width="28" height="28"> Trilha Acadêmica</a>
+    <nav id="menu-principal" aria-label="Menu principal">
+      <ul>
+        <li><a href="meus-trabalhos.html" class="linha"><img src="img/icone-casa-branco.svg" alt="" width="18" height="18"> Meus trabalhos</a></li>
+      </ul>
+    </nav>
+    <p class="usuario-atual linha">
+      Usando como:
+      <a href="index.html" class="trocar-usuario linha" title="Trocar de usuário">
+        <span id="nome-usuario-atual">...</span> <img src="img/icone-seta-baixo-tinta.svg" alt="" width="18" height="18">
+      </a>
+    </p>
+  </header>
+
+  <main id="conteudo" class="painel">
+    <div class="topo-pagina entre">
+      <div class="linha">
+        <a href="meus-trabalhos.html" class="voltar"><img src="img/icone-seta-voltar-tinta.svg" alt="Voltar" width="24" height="24"></a>
+        <div>
+          <h1 id="nome-trabalho">Trabalho</h1>
+          <p id="info-trabalho" class="pequeno"></p>
+        </div>
+      </div>
+      <div class="linha prazos">
+        <p class="caixa-prazo"><strong>Prazo interno</strong> <span id="texto-prazo-interno"></span></p>
+        <p class="caixa-prazo"><strong>Prazo final</strong> <span id="texto-prazo-final"></span></p>
+        <div class="progresso-trabalho">
+          <p><strong>Progresso</strong> — <span id="texto-progresso"></span></p>
+          <div class="barra"><span id="barra-progresso" class="barra-preenchida"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="barra-acoes">
+      <label class="linha"><input type="checkbox" id="so-minhas"> Só minhas tarefas</label>
+      <a href="criar-tarefa.html" id="btn-nova-tarefa" class="botao botao-primario botao-pequeno"><img src="img/icone-mais-branco.svg" alt="" width="16" height="16"> Nova tarefa</a>
+      <a href="criar-trabalho.html" id="btn-editar-trabalho" class="botao botao-pequeno"><img src="img/icone-lapis-tinta.svg" alt="" width="16" height="16"> Editar trabalho</a>
+      <a href="historico.html" class="botao botao-pequeno"><img src="img/icone-historico-tinta.svg" alt="" width="16" height="16"> Histórico</a>
+      <a href="avaliacao.html" class="botao botao-pequeno"><img src="img/icone-estrela-tinta.svg" alt="" width="16" height="16"> Avaliação</a>
+      <a href="relatorio.html" class="botao botao-pequeno"><img src="img/icone-relatorio-tinta.svg" alt="" width="16" height="16"> Relatório</a>
+      <form id="form-finalizar" action="avaliacao.html">
+        <button type="submit" id="btn-finalizar" class="botao botao-sucesso botao-pequeno"><img src="img/icone-check-branco.svg" alt="" width="16" height="16"> Finalizar trabalho</button>
+      </form>
+    </div>
+
+    <p id="msg-painel" class="mensagem oculto"></p>
+
+    <div class="quadro">
+      <section class="coluna-quadro coluna-a-fazer caixa-cinza">
+        <h2>A fazer (<span id="qtd-a-fazer">0</span>)</h2>
+        <div id="lista-a-fazer"></div>
+      </section>
+      <section class="coluna-quadro coluna-em-andamento caixa-cinza">
+        <h2>Em andamento (<span id="qtd-em-andamento">0</span>)</h2>
+        <div id="lista-em-andamento"></div>
+      </section>
+      <section class="coluna-quadro coluna-concluida caixa-cinza">
+        <h2>Concluída (<span id="qtd-concluida">0</span>)</h2>
+        <div id="lista-concluida"></div>
+      </section>
+    </div>
+
+    <ul class="legenda linha">
+      <li><strong>Semáforo de prazos:</strong></li>
+      <li class="linha"><span class="semaforo no-prazo"></span> No prazo</li>
+      <li class="linha"><span class="semaforo vence-breve"></span> Vence em até 3 dias</li>
+      <li class="linha"><span class="semaforo atrasada"></span> Atrasada</li>
+      <li class="linha"><span class="semaforo concluida"></span> Concluída</li>
+    </ul>
+  </main>
+
+  <footer id="rodape">
+    <p>Trilha Acadêmica — organização de trabalhos em grupo</p>
+  </footer>
+
+  <script src="js/comum.js"></script>
+  <script src="js/painel-trabalho.js"></script>
+</body>
+</html>
