@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Histórico do trabalho — Trilha Acadêmica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="cabecalho">
+    <a href="meus-trabalhos.html" class="logo linha"><img src="img/icone-escola-branco.svg" alt="" width="28" height="28"> Trilha Acadêmica</a>
+    <nav id="menu-principal" aria-label="Menu principal">
+      <ul>
+        <li><a href="meus-trabalhos.html" class="linha"><img src="img/icone-casa-branco.svg" alt="" width="18" height="18"> Meus trabalhos</a></li>
+      </ul>
+    </nav>
+    <p class="usuario-atual linha">
+      Usando como:
+      <a href="index.html" class="trocar-usuario linha" title="Trocar de usuário">
+        <span id="nome-usuario-atual">...</span> <img src="img/icone-seta-baixo-tinta.svg" alt="" width="18" height="18">
+      </a>
+    </p>
+  </header>
+
+  <main id="conteudo" class="painel">
+    <div class="topo-pagina entre">
+      <div class="linha">
+        <a href="painel-trabalho.html" class="voltar"><img src="img/icone-seta-voltar-tinta.svg" alt="Voltar" width="24" height="24"></a>
+        <div>
+          <h1>Histórico do trabalho</h1>
+          <p id="nome-trabalho" class="pequeno"></p>
+        </div>
+      </div>
+      <div class="filtros linha">
+        <div class="campo">
+          <label for="filtro-membro">Membro</label>
+          <select id="filtro-membro"><option value="0">Todos</option></select>
+        </div>
+        <div class="campo">
+          <label for="filtro-acao">Ação</label>
+          <select id="filtro-acao">
+            <option value="todas">Todas</option>
+            <option value="criou">Criação</option>
+            <option value="editou">Edição</option>
+            <option value="iniciou">Início</option>
+            <option value="transferiu">Transferência</option>
+            <option value="entregou">Entrega</option>
+            <option value="concluiu">Conclusão</option>
+            <option value="membro">Membros</option>
+            <option value="finalizou">Finalização</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <p class="aviso linha"><img src="img/icone-cadeado-azul.svg" alt="" width="20" height="20"> Os registros são permanentes: o histórico não pode ser editado nem apagado.</p>
+
+    <section class="cartao">
+      <p id="contador-historico" class="pequeno"></p>
+      <ol id="lista-historico" class="linha-do-tempo"></ol>
+    </section>
+  </main>
+
+  <footer id="rodape">
+    <p>Trilha Acadêmica — organização de trabalhos em grupo</p>
+  </footer>
+
+  <script src="js/comum.js"></script>
+  <script src="js/historico.js"></script>
+</body>
+</html>

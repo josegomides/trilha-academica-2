@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avaliação entre pares — Trilha Acadêmica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="cabecalho">
+    <a href="meus-trabalhos.html" class="logo linha"><img src="img/icone-escola-branco.svg" alt="" width="28" height="28"> Trilha Acadêmica</a>
+    <nav id="menu-principal" aria-label="Menu principal">
+      <ul>
+        <li><a href="meus-trabalhos.html" class="linha"><img src="img/icone-casa-branco.svg" alt="" width="18" height="18"> Meus trabalhos</a></li>
+      </ul>
+    </nav>
+    <p class="usuario-atual linha">
+      Usando como:
+      <a href="index.html" class="trocar-usuario linha" title="Trocar de usuário">
+        <span id="nome-usuario-atual">...</span> <img src="img/icone-seta-baixo-tinta.svg" alt="" width="18" height="18">
+      </a>
+    </p>
+  </header>
+
+  <main id="conteudo" class="painel">
+    <div class="topo-pagina entre">
+      <div class="linha">
+        <a href="painel-trabalho.html" class="voltar"><img src="img/icone-seta-voltar-tinta.svg" alt="Voltar" width="24" height="24"></a>
+        <div>
+          <h1>Avaliação entre pares</h1>
+          <p id="nome-trabalho" class="pequeno"></p>
+        </div>
+      </div>
+      <div class="status-avaliacoes">
+        <p class="linha"><img src="img/icone-grupo-azul.svg" alt="" width="22" height="22"> <span id="texto-status-avaliacao"></span></p>
+        <div class="barra"><span id="barra-avaliacao" class="barra-preenchida"></span></div>
+      </div>
+    </div>
+
+    <p id="aviso-avaliacao" class="aviso">A avaliação só é liberada após a finalização do trabalho pelo líder.</p>
+    <p id="msg-avaliacao" class="mensagem oculto"></p>
+
+    <form id="form-avaliacao" class="form-avaliacao" novalidate>
+      <fieldset class="cartao coluna-membros">
+        <legend>Avaliar colega</legend>
+        <ul id="lista-colegas" class="lista-opcoes"></ul>
+      </fieldset>
+
+      <section class="cartao coluna-criterios">
+        <h2 id="titulo-avaliar">Avalie o colega</h2>
+        <p class="pequeno">Clique nas estrelas: 1 (muito fraco) a 5 (excelente).</p>
+        <div id="lista-criterios"></div>
+        <p id="erro-notas" class="mensagem-erro"></p>
+
+        <div class="campo">
+          <label for="ponto-forte">Um ponto forte deste colega (opcional)</label>
+          <textarea id="ponto-forte" rows="3" maxlength="300"></textarea>
+        </div>
+
+        <div class="entre">
+          <p class="pequeno linha"><img src="img/icone-cadeado-cinza.svg" alt="" width="16" height="16"> Avaliação anônima: o colega vê apenas a média das notas.</p>
+          <button type="submit" class="botao botao-primario"><img src="img/icone-enviar-branco.svg" alt="" width="20" height="20"> Enviar avaliação</button>
+        </div>
+      </section>
+    </form>
+  </main>
+
+  <footer id="rodape">
+    <p>Trilha Acadêmica — organização de trabalhos em grupo</p>
+  </footer>
+
+  <script src="js/comum.js"></script>
+  <script src="js/avaliacao.js"></script>
+</body>
+</html>
