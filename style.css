@@ -1,0 +1,691 @@
+/* =========================================================
+   Trilha Acadêmica — style.css (todas as telas)
+   ========================================================= */
+
+/* ---------- 1. Cores ---------- */
+:root {
+  --azul:         #1D5BD8;
+  --azul-escuro:  #0F2C66;
+  --azul-medio:   #A9C4F2;
+  --azul-claro:   #E6EFFC;
+  --verde:        #22A447;
+  --verde-escuro: #187A35;
+  --verde-claro:  #E3F5E8;
+  --amarelo:      #F2B705;
+  --amarelo-escuro: #7A5600;
+  --amarelo-claro:  #FFF4CC;
+  --vermelho:     #D93025;
+  --vermelho-claro: #FDE7E5;
+  --cinza-claro:  #EEF1F5;
+  --cinza-medio:  #9AA3B2;
+  --cinza:        #5A6270;
+  --roxo:         #7C3AED;
+  --laranja:      #E8710A;
+  --estrela:      #F5B301;
+  --fundo:        #F2F5FA;
+  --tinta:        #16213A;
+  --linha:        #DCE3EE;
+  --branco:       #FFFFFF;
+  --sombra:       rgba(22, 33, 58, 0.08);
+}
+
+/* ---------- 2. Reset e base ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--tinta);
+  background-color: var(--fundo);
+}
+
+ul, ol { list-style: none; }
+img    { display: block; }
+a      { color: var(--azul); }
+h1     { font-size: 1.6rem; line-height: 1.3; }
+h2     { font-size: 1.15rem; line-height: 1.3; }
+h3     { font-size: 1rem; line-height: 1.3; }
+
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid var(--azul-medio);
+  outline-offset: 2px;
+}
+
+/* ---------- 3. Classes de uso geral ---------- */
+
+/* Um item em cada ponta (quebra de linha em telas estreitas) */
+.entre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Caixa branca com borda */
+.cartao {
+  padding: 0.8rem 1rem;
+  background-color: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+}
+
+/* Caixa com fundo cinza-azulado */
+.caixa-cinza {
+  padding: 1rem 1.25rem;
+  background-color: var(--fundo);
+  border: 1px solid var(--linha);
+  border-radius: 12px;
+}
+
+/* Texto pequeno e cinza */
+.pequeno {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--cinza);
+}
+
+/* Ícone + texto lado a lado (depois de .pequeno, para poder ser usada junto) */
+.linha {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.colunas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.coluna       { flex: 1 1 320px; }
+.coluna-larga { flex: 2 1 360px; }
+
+/* ---------- 4. Cabeçalho e rodapé ---------- */
+#cabecalho {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 0.75rem 2rem;
+  color: var(--branco);
+  background-color: var(--azul-escuro);
+}
+
+#cabecalho a {
+  font-weight: 600;
+  color: var(--branco);
+  text-decoration: none;
+}
+
+#cabecalho .logo { font-size: 1.15rem; }
+
+#menu-principal {
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--azul-medio);
+}
+
+#cabecalho .usuario-atual {
+  margin-left: auto;          /* empurra para a direita */
+  font-size: 0.9rem;
+}
+
+#cabecalho .trocar-usuario {
+  padding: 0.3rem 0.5rem 0.3rem 0.8rem;
+  color: var(--tinta);
+  background-color: var(--branco);
+  border-radius: 6px;
+}
+
+#rodape {
+  padding: 0.5rem 2rem 2rem;
+  font-size: 0.85rem;
+  text-align: center;
+  color: var(--cinza);
+}
+
+/* ---------- 5. Estrutura da página ---------- */
+.painel {
+  width: calc(100% - 2rem);
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem 2rem;
+  background-color: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 14px;
+  box-shadow: 0 4px 16px var(--sombra);
+}
+
+.topo-pagina { margin-bottom: 1.5rem; }
+
+.voltar {
+  padding: 0.3rem;
+  border-radius: 8px;
+}
+
+.voltar:hover { background-color: var(--azul-claro); }
+
+.titulo-secao { margin-bottom: 1rem; }
+
+/* ---------- 6. Botões ---------- */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.3rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--tinta);
+  text-decoration: none;
+  background-color: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.botao:hover { background-color: var(--azul-claro); }
+
+.botao-primario {
+  color: var(--branco);
+  background-color: var(--azul);
+}
+
+.botao-sucesso {
+  color: var(--branco);
+  background-color: var(--verde);
+}
+
+.botao-primario:hover,
+.botao-sucesso:hover { background-color: var(--azul-escuro); }
+
+.botao-pequeno {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.82rem;
+}
+
+.botao.desabilitado { opacity: 0.45; }
+
+/* ---------- 7. Semáforo, etiquetas e barra de progresso ---------- */
+
+/*
+  Cada situação define as suas cores em variáveis.
+  A bolinha (.semaforo) e a etiqueta (.etiqueta) usam essas variáveis,
+  então basta trocar a classe da situação para mudar a cor.
+*/
+.no-prazo    { --cor: var(--verde);      --cor-texto: var(--verde-escuro);   --cor-fundo: var(--verde-claro); }
+.vence-breve { --cor: var(--amarelo);    --cor-texto: var(--amarelo-escuro); --cor-fundo: var(--amarelo-claro); }
+.atrasada    { --cor: var(--vermelho);   --cor-texto: var(--vermelho);       --cor-fundo: var(--vermelho-claro); }
+.concluida   { --cor: var(--cinza-medio); --cor-texto: var(--cinza);         --cor-fundo: var(--cinza-claro); }
+.status      { --cor-texto: var(--azul); --cor-fundo: var(--azul-claro); }
+
+.semaforo {
+  display: inline-block;
+  flex: none;
+  width: 0.9rem;
+  height: 0.9rem;
+  background-color: var(--cor);
+  border-radius: 50%;
+}
+
+.semaforo-grande {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+.etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+  border-radius: 999px;
+}
+
+.texto-atrasado {
+  font-weight: 600;
+  color: var(--vermelho);
+}
+
+.barra {
+  height: 8px;
+  background-color: var(--linha);
+  border-radius: 999px;
+}
+
+.barra-preenchida {
+  display: block;
+  width: 0;                   /* o JavaScript define a largura */
+  height: 100%;
+  background-color: var(--verde);
+  border-radius: 999px;
+}
+
+/* ---------- 8. Avisos e mensagens ---------- */
+.aviso {
+  margin-bottom: 1.25rem;
+  padding: 0.7rem 1rem;
+  font-size: 0.92rem;
+  background-color: var(--azul-claro);
+  border: 1px solid var(--azul-medio);
+  border-radius: 8px;
+}
+
+.aviso-sucesso,
+.mensagem-sucesso {
+  color: var(--verde-escuro);
+  background-color: var(--verde-claro);
+  border: 1px solid var(--verde);
+}
+
+.mensagem {
+  margin: 0.75rem 0;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+}
+
+.mensagem.mensagem-erro {
+  background-color: var(--vermelho-claro);
+  border: 1px solid var(--vermelho);
+}
+
+/* ---------- 9. Formulários ---------- */
+fieldset { border: none; }
+
+legend {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.campo { margin-bottom: 1rem; }
+
+.campo label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+}
+
+.campo .erro {
+  border-color: var(--vermelho);
+  background-color: var(--vermelho-claro);
+}
+
+.mensagem-erro {
+  font-size: 0.82rem;
+  color: var(--vermelho);
+}
+
+.obrigatorio { color: var(--vermelho); }
+
+.lista-opcoes li { margin-bottom: 0.5rem; }
+
+.acoes-formulario {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+/* ---------- 10. Linha do tempo (histórico) ---------- */
+.linha-do-tempo li {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Coluna da bolinha + traço vertical que liga ao próximo item */
+.marcador {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.marcador-icone,
+.marcador-ponto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  background-color: var(--cor);
+  border-radius: 50%;
+}
+
+.marcador-ponto {
+  width: 0.9rem;
+  height: 0.9rem;
+  margin-top: 0.35rem;
+}
+
+.marcador-trilho {
+  flex: 1;
+  width: 2px;
+  margin: 0.3rem 0;
+  background-color: var(--linha);
+}
+
+.evento {
+  padding-bottom: 1.25rem;
+  font-size: 0.93rem;
+}
+
+/* Cor de cada tipo de ação */
+.acao-criou      { --cor: var(--roxo); }
+.acao-editou     { --cor: var(--amarelo); }
+.acao-iniciou    { --cor: var(--azul); }
+.acao-transferiu { --cor: var(--laranja); }
+.acao-entregou   { --cor: var(--verde-escuro); }
+.acao-concluiu   { --cor: var(--verde); }
+.acao-membro,
+.acao-finalizou  { --cor: var(--azul-escuro); }
+
+/* ---------- 11. Tela 1 — Escolher usuário ---------- */
+.entrada {
+  display: flex;
+  flex-wrap: wrap;
+  width: calc(100% - 2rem);
+  max-width: 1100px;
+  margin: 3rem auto 2rem;
+  background-color: var(--branco);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px var(--sombra);
+}
+
+.entrada section {
+  flex: 2 1 300px;
+  padding: 2rem;
+}
+
+.entrada h2 {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.entrada .apresentacao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex: 1 1 240px;
+  text-align: center;
+  color: var(--branco);
+  background-color: var(--azul-escuro);
+  border-radius: 16px 0 0 16px;
+}
+
+.apresentacao h1 { font-size: 2rem; }
+
+.cartao-usuario {
+  margin-bottom: 0.6rem;
+  color: var(--tinta);
+  text-decoration: none;
+}
+
+.cartao-usuario:hover,
+.cartao-usuario.ativo {
+  background-color: var(--azul-claro);
+  border-color: var(--azul-medio);
+}
+
+.avatar {
+  padding: 0.5rem;
+  background-color: var(--azul-claro);
+  border-radius: 50%;
+}
+
+.cartao-usuario.ativo .avatar { background-color: var(--branco); }
+
+.restaurar {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--linha);
+}
+
+/* ---------- 12. Tela 2 — Meus trabalhos ---------- */
+.cartao-trabalho {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 1.25rem;
+}
+
+.icone-trabalho {
+  flex: none;
+  padding: 0.6rem;
+  background-color: var(--azul-claro);
+  border-radius: 10px;
+}
+
+.conteudo-trabalho { flex: 1; }
+
+.cartao-trabalho .entre { align-items: flex-start; }
+
+.etiquetas {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
+}
+
+.progresso .barra { flex: 1; }
+
+/* ---------- 13. Tela 4 — Painel do trabalho ---------- */
+.prazos { flex-wrap: wrap; }
+
+.caixa-prazo {
+  padding: 0.5rem 0.8rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  background-color: var(--azul-claro);
+  border-radius: 8px;
+}
+
+.caixa-prazo strong {
+  display: block;
+  color: var(--azul);
+}
+
+.progresso-trabalho {
+  width: 240px;
+  font-size: 0.85rem;
+}
+
+.barra-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--linha);
+  border-bottom: 1px solid var(--linha);
+}
+
+#form-finalizar { margin-left: auto; }
+
+.quadro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.coluna-quadro {
+  flex: 1 1 260px;
+  padding: 0.75rem;
+}
+
+.coluna-quadro h2 {
+  margin-bottom: 0.75rem;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.95rem;
+  background-color: var(--cinza-claro);
+  border-radius: 8px;
+}
+
+.coluna-em-andamento h2 { background-color: var(--azul-claro); }
+.coluna-concluida h2    { background-color: var(--verde-claro); }
+
+.coluna-quadro .cartao { margin-bottom: 0.6rem; }
+
+.cartao h3 {
+  margin-bottom: 0.4rem;
+  font-size: 0.92rem;
+}
+
+.cartao h2 a,
+.cartao h3 a {
+  color: var(--tinta);
+  text-decoration: none;
+}
+
+.cartao h2 a:hover,
+.cartao h3 a:hover { text-decoration: underline; }
+
+.legenda {
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.25rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.88rem;
+  border: 1px solid var(--azul-medio);
+  border-radius: 10px;
+}
+
+/* ---------- 14. Tela 6 — Detalhe da tarefa ---------- */
+.tarefa-resumo {
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--linha);
+}
+
+.tarefa-resumo h2 { font-size: 1.3rem; }
+
+.tarefa-resumo p { margin-top: 0.3rem; }
+
+.tarefa-lateral {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.lista-entregas li { margin-bottom: 0.6rem; }
+
+/* ---------- 15. Tela 7 — Histórico ---------- */
+.filtros { align-items: flex-end; }
+
+.filtros .campo { margin-bottom: 0; }
+
+/* ---------- 16. Tela 8 — Avaliação entre pares ---------- */
+.status-avaliacoes { width: 280px; }
+
+.form-avaliacao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.coluna-membros   { flex: 1 1 220px; }
+.coluna-criterios { flex: 3 1 400px; }
+
+.cartao-membro.selecionado {
+  font-weight: 600;
+  color: var(--azul);
+  background-color: var(--azul-claro);
+  border-color: var(--azul-medio);
+}
+
+.cartao-membro.avaliado {
+  color: var(--cinza);
+  background-color: var(--cinza-claro);
+}
+
+.criterio { margin: 1rem 0; }
+
+.estrela {
+  padding: 0 0.1rem;
+  font-size: 1.7rem;
+  line-height: 1.2;
+  color: var(--linha);
+  background-color: transparent;
+  border: none;
+}
+
+.estrela.preenchida { color: var(--estrela); }
+
+/* ---------- 17. Tela 9 — Relatório ---------- */
+.resumo-relatorio {
+  gap: 1.5rem 2.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+table {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  font-size: 0.88rem;
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.55rem 0.6rem;
+  text-align: center;
+  border-bottom: 1px solid var(--linha);
+}
+
+thead th {
+  font-size: 0.78rem;
+  line-height: 1.3;
+  color: var(--azul-escuro);
+  background-color: var(--azul-claro);
+}
+
+tbody th {
+  min-width: 8rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) { background-color: var(--fundo); }
+
+.lista-comentarios {
+  padding-left: 1.25rem;
+  list-style: disc;
+  font-style: italic;
+}
+
+/* ---------- 18. Esconder (sempre por último) ----------
+   O JavaScript liga e desliga esta classe. Ela fica no fim do arquivo
+   para vencer regras como .botao { display: inline-flex }, que têm a
+   mesma força: na cascata, a regra que vem depois ganha. */
+.oculto { display: none; }
